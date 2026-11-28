@@ -13,11 +13,12 @@ Try them all!!
 
 ## Francisco Street
 
-* Lady in shorts
-* Darlene + baby Howard/ Gough&B+F
+* Cristie ~ Lady in shorts
+* Darlene + baby Howard + Eric Gough&B+F
 * Grayson ~ bike + jeep
 * Gus ~ two houses ~ van  
-  * Lauren ~ Jade
+  * Lauren ~ Jade ~ vadjag
+  * Kyle
   * Dogs: Holly ~ cubby? ~  Poodle: lean?
 * Howard + carl
 * John: trenchcoat
