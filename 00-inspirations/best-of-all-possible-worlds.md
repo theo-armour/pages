@@ -26,5 +26,7 @@ Will those individual optimisms eventually converge or diverge? Will they reduce
 
 Creativity versus standardization
 
+## Links
 
+* https://adam.ci/train/goals-do-not-work/ ~ https://news.ycombinator.com/item?id=50713342
 
