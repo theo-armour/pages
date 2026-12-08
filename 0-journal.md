@@ -1,5 +1,16 @@
 # Theo Pages Journal
 
+## 2026-12-06
+
+Reorganized so that no note sits more than three folders deep: category / topic / subtopic / note. Done with Claude; release `r1` on GitHub is the snapshot from just before.
+
+* Deleted two exact duplicates: `13-technology-applied-sciences/architecture/` (same as `06-human-activities/architecture/`) and `00-commons/sfpl/` (same as `03-geography-places/san-francisco/sfpl/`).
+* Dropped wrapper folders. `philosophy/branches/` is gone: `epistemology`, `ethics`, `logic` and `metaphysics` now sit directly under `10-philosophy-and-thinking`. `computing-software/languages/` is gone too.
+* Julia Morgan moved to `06-human-activities/julia-morgan-sflpars/`; literature to `02-culture-and-the-arts/literature/`.
+* Removed empty folders.
+* Not done yet: `=-Topics/` is still its own area, `00-journal/` still has year folders duplicated in `archive/`, and Raindrop still has the old deep collections.
+* Old links to moved notes are broken, on purpose.
+
 
 
 ## 2024-01-09

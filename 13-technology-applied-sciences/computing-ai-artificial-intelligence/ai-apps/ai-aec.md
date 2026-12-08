@@ -4,7 +4,7 @@
 
 A first pass at checking out the AI scene in AEC.
 
-For AEC matters that are not AI related, see the [AEC Read Me](https://theo-armour.github.io/pages/#13-technology-applied-sciences/architecture/README.md ).
+For AEC matters that are not AI related, see the [AEC Read Me](https://theo-armour.github.io/pages/#06-human-activities/architecture/README.md ).
 
 This Read Me is intended be read in conjunction with:
 
