@@ -1,7 +1,7 @@
 # Cooking
 
 
-### Containers
+## Containers
 
 * Get food out of plastic and into glass as soon as open
   * Makes it pretty to bring to desk
@@ -9,11 +9,9 @@
   * Do transfer at sink to make it easier to pick up drips and spills
 
 
-### Microwave
+## Microwave
 
 * Never wave plastic
-
-
 
 ## Ekobo
 
