@@ -7,6 +7,7 @@
 * Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews
 
 What is already known
+
 * Previous research trials suggest that physical activity may have similar effects to psychotherapy and pharmacotherapy
 for patients with depression, anxiety or psychological distress.
 * Studies have evaluated different forms of physical activity, invarying dosages, in different population subgroups, and using different comparator groups, making it difficult for clinicians to understand the body of evidence for physical activity in the management of mental health disorders.
