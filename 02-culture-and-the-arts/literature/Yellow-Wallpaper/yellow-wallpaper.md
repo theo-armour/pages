@@ -7,6 +7,7 @@ by Charlotte Perkins Gilman
 ## Links
 
 * https://en.wikipedia.org/wiki/The_Yellow_Wallpaper
+* https://www.gutenberg.org/ebooks/1952
 * https://www.gutenberg.org/cache/epub/1952/pg1952-images.html
 * https://www.nlm.nih.gov/exhibition/theliteratureofprescription/exhibitionAssets/digitalDocs/The-Yellow-Wall-Paper.pdf
 
