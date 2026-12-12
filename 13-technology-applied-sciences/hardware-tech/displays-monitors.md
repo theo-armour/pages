@@ -1,6 +1,14 @@
 # Displays
 
+
+
 https://www.sunnysidesoft.com/virtualtablet/
+
+## 2026-12-11 E-Ink displays
+
+* https://www.seeedstudio.com/catalogsearch/result
+* https://www.seeedstudio.com/reTerminal-E1003-p-6731.html
+
 
 ## Sharing
 
