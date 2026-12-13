@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TooToo</title>
-<meta name="description" content="Content brought to you by TooToo, the single-file GitHub repository viewer.">
+<title>Pages</title>
+<meta name="description" content="My digital commonplace book.">
 <meta name="tootoo-release" content="r7">
 <meta name="tootoo-built" content="2026-12-12 12:25">
 
@@ -20,6 +20,7 @@ window.TOOTOO_CONFIG = {
   subtitle: '',
   faviconFile: 'favicon.ico',
   subtitle: 'a GitHub repository browser',
+  description: 'My digital commonplace book.',
   headingFontUrl: 'https://fonts.googleapis.com/css2?family=Patua+One&display=swap',
   headingFont: '"Patua One", serif',
   hiddenFolders: [ 'Images' ],
