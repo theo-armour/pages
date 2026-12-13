@@ -4,6 +4,13 @@ medium.com ways to split my writing personalities
 
 newest at top
 
+
+* 2026-12-12: A policy for naming buildings — with people who have done bad things.
+* Blog post: Cruel Optimism
+* Blog post: Nvidia is about money Not about AI.
+* Blog post: The money people are saying, "Bring on the scammers."
+* Blog post: I need a travel agent.
+* 2026-12-12: NVIDIA chips — unknown contents. We don't know what's in the NVIDIA chips. Could they be doing anything naughty? Who knows?
 * 2026-03-01 ~ tech moments that changed my life ~ calculators, star-wars, zx-81
 * 2025-08-28: two old soap
 * 2025-08-28: School for aging
