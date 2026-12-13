@@ -5,7 +5,7 @@ medium.com ways to split my writing personalities
 newest at top
 
 
-* Blog Post: A policy for naming buildings — with people who have done bad things.
+* 2026-12-12: A policy for naming buildings — with people who have done bad things.
 * Blog post: Cruel Optimism
 * Blog post: Nvidia is about money Not about AI.
 * Blog post: The money people are saying, "Bring on the scammers."
