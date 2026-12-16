@@ -99,7 +99,7 @@ Staff
 * Lucca
 
 
-Scott , Tom new buyers
+Scott, Tom new buyers
 
 
 https://estate8.com
