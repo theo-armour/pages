@@ -94,7 +94,11 @@ Staff
 * Joe (Little Joe ~ Creative things
 * Kyler ~ PT wannabe ~ contract at Adobe ~ Man of color
 * ++Tony
-* Anders Grigel Thomsen ~ \559-476-6759 ~ Ahnus ~ Danish ~ hearts Kierkegaard ~Wife Sarah producer _Carnival Row_
+* Anders Grigel Thomsen ~ \559-476-6759 ~ Ahnus ~ Danish ~ hearts Kierkegaard ~Wife Sarah producer _Carnival
+* Louise
+
+
+ Row_
 
 Regulars
 
