@@ -104,9 +104,6 @@ Scott, Tom new buyers
 
 https://estate8.com
 
-
- Row_
-
 Regulars
 
 * Gary ~ social worker
