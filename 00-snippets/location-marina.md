@@ -96,7 +96,7 @@ Staff
 * ++Tony
 * Anders Grigel Thomsen ~ \559-476-6759 ~ Ahnus ~ Danish ~ hearts Kierkegaard ~Wife Sarah producer _Carnival
 * Louise
-* 
+* Lucca
 
 
 Scott , Tom new buyers
