@@ -100,7 +100,7 @@ Staff
 
 
 Scott , Tom new buyers
-https://estate8com
+https://estate8.com
 
 
  Row_
