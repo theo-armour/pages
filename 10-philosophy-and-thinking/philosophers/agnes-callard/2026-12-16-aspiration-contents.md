@@ -28,9 +28,11 @@ Conclusion
 
 ## Chapter summaries
 
-Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations from the book, and not yet checked against the text by Theo.
+Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations from the book, and not yet checked against the text by Theo. The "Memory hook" lines are Claude's own aphorisms, not Callard's words.
 
 ### Introduction
+
+**Memory hook:** You can want to want.
 
 * Aspiration: the rational process by which we work to care about something new ~ becoming a parent, a music lover, a member of a profession
 * The aspirant only partly grasps the value she is pursuing; getting a full grasp of it is the point of the work
@@ -39,12 +41,16 @@ Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations 
 
 ### Chapter 1: Decision Theory and Transformative Choice
 
+**Memory hook:** Becoming is a road, not a fork.
+
 * Takes on L. A. Paul (transformative experience) and Edna Ullmann-Margalit (big decisions): choices that change your preferences cannot be made rationally by the usual weighing of outcomes
 * Callard: the mistake is treating these changes as a single moment of decision
 * Becoming a parent or a music lover is a long learning process, already underway before any "decision" and continuing long after
 * So decision theory is not the only kind of practical rationality; value-learning over time is another
 
 ### Chapter 2: Proleptic Reasons
+
+**Memory hook:** Borrow your reason from the person you are becoming.
 
 * The core idea of the book. A proleptic reason is one you act on while knowing your own grasp of it is defective
 * Two faces: a proximate face (the grade, the teacher's approval, wanting to seem cultured) and a distal face (the value of the music itself, fully visible only to the person you will become)
@@ -54,6 +60,8 @@ Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations 
 
 ### Chapter 3: Intrinsic and Extrinsic Conflict
 
+**Memory hook:** You can weigh two goods, but you cannot weigh two scales.
+
 * Extrinsic conflict: two things I value cannot both be had ~ deliberation can settle it
 * Intrinsic conflict: I am divided at the level of my values themselves; two evaluative points of view compete in one person
 * Deliberation cannot settle intrinsic conflict, because deliberating already assumes one point of view to weigh from
@@ -62,12 +70,16 @@ Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations 
 
 ### Chapter 4: Akrasia
 
+**Memory hook:** The akratic is stuck between two selves; the aspirant is traveling between them.
+
 * Akrasia (weakness of will): acting against your own better judgment
 * Callard reads it as a case of intrinsic conflict ~ the akratic acts on a reason belonging to a point of view her all-things-considered judgment did not take in
 * That is why akrasia is intelligible rather than simply irrational, and also why the strong-willed person is still conflicted
 * The akratic and the aspirant are cousins: both live between two evaluative outlooks; the aspirant is on her way out of the conflict
 
 ### Chapter 5: The Problem of Self-Creation
+
+**Memory hook:** The future self pulls; the past self does not push.
 
 * Galen Strawson's dilemma: either my new values follow from my old ones (then nothing truly new), or they do not (then the change happened to me, not by me)
 * Two failed models: self-endorsement (I ratify what I am) and self-cultivation (I use my present values to improve myself by their lights)
@@ -77,12 +89,16 @@ Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations 
 
 ### Chapter 6: Self-Creation and Responsibility
 
+**Memory hook:** Ambition changes the world; aspiration changes what you see in it.
+
 * Aspiration is a learning process, from an inadequate to an adequate grasp of a value
 * Aspiration vs ambition: the ambitious person makes large changes in the world without learning anything new about what is valuable
 * An asymmetrical account of responsibility for who we are: credit for good values to the extent we got them by aspiring; blame for bad ones to the extent they come from a culpable failure to aspire
 * Aspirants depend on teachers, mentors, and surroundings ~ needing help does not cancel the achievement being one's own
 
 ### Conclusion
+
+**Memory hook:** You can grieve a value you never got to hold.
 
 * The book's posture is defensive: making room for something existing theories rule out
 * A further argument from grief: someone who aspired to motherhood and cannot have a child grieves a value she never fully possessed ~ rational only if aspiration is real
