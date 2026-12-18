@@ -5,7 +5,13 @@ Agnes Callard, Oxford University Press, 2018
 * https://academic.oup.com/book/4936
 * https://www.amazon.com/dp/0190639482
 
-## Contents
+## See Also
+
+* https://www.noahpinion.blog/p/bumbition
+https://news.ycombinator.com/item?id=50932152
+* Not?: https://www.paulgraham.com/greatwork.html
+
+## Claude: Contents
 
 Introduction
 
@@ -51,6 +57,8 @@ Summaries drafted by Claude (AI), 2026-12-16, in its own words ~ not quotations 
 ### Chapter 2: Proleptic Reasons
 
 **Memory hook:** Borrow your reason from the person you are becoming.
+
+>> Theo says you cannot weigh a scale. You cannot cook a stove. 
 
 * The core idea of the book. A proleptic reason is one you act on while knowing your own grasp of it is defective
 * Two faces: a proximate face (the grade, the teacher's approval, wanting to seem cultured) and a distal face (the value of the music itself, fully visible only to the person you will become)
