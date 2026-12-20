@@ -11,7 +11,6 @@ Being a gifted amateur means you can explore many different fields and interests
 
 And this came after my, or during my English Channel attempt.
 
-
 Nonetheless, we still need to double-click.
 To go deep.
 To master something.

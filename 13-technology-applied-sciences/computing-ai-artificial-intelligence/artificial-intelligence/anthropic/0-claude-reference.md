@@ -28,8 +28,6 @@ Explore by topic is a good place to start?
 
 * https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/prompt-generator
 
-
-
 ## Claude Support
 
 * https://support.claude.com/en/

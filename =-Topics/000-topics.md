@@ -9,8 +9,6 @@ Another of organizing the world's knowledge is by topic.
 
 * https://en.wikipedia.org/wiki/Academic_discipline
 
-
-
 ## B
 
 * https://en.wikipedia.org/wiki/Business
