@@ -6,7 +6,7 @@ The originals in `computing-ai-artificial-intelligence/` are untouched. Nothing 
 
 ## Rules used
 
-- **Live or archive:** last real edit in 2025 or 2026 is live; earlier goes to `archive-YYYY/` by the year of that edit. Bulk reformatting commits (more than 60 files at once) were ignored when dating.
+- **Live or archive:** last real edit in 2025 or 2026 is live; earlier goes to `YYYY/` by the year of that edit. Bulk reformatting commits (more than 60 files at once) were ignored when dating.
 - **Notes or reference:** live files are split into `notes/` (yours) and `reference/` (other people's). This split is my guess from a quick look at each file — please check it.
 - **Empty files** go to `archive-empty/`.
 - **Not AI:** the old `quiet/` folder holds dev-tool notes (ESLint, GitLab, Notepad++ and so on). They sit in `not-ai/` until you say where they belong.
@@ -18,9 +18,9 @@ The originals in `computing-ai-artificial-intelligence/` are untouched. Nothing 
 
 | Pile | Files |
 |---|---|
-| `archive-2023/` | 47 |
-| `archive-2024/` | 11 |
-| `archive-2025/` | 1 |
+| `2023/` | 47 |
+| `2024/` | 11 |
+| `2025/` | 1 |
 | `archive-empty/` | 8 |
 | `not-ai/` | 12 |
 | `notes/` | 25 |
@@ -31,7 +31,7 @@ The originals in `computing-ai-artificial-intelligence/` are untouched. Nothing 
 
 No page elsewhere in Pages links into the old AI folder, and no file inside it links to another by relative path. So moving these breaks no internal links.
 
-## archive-2023/
+## 2023/
 
 | New name | Old path | Dated | By | Note |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ No page elsewhere in Pages links into the old AI folder, and no file inside it l
 | `google-course-ransformer-models-and-bert-model.md` | `artificial-intelligence/google-course/ransformer-models-and-bert-model.md` | 2023-08-10 | last edit |  |
 | `google-course-readme.md` | `artificial-intelligence/google-course/README.md` | 2023-08-09 | last edit |  |
 
-## archive-2024/
+## 2024/
 
 | New name | Old path | Dated | By | Note |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ No page elsewhere in Pages links into the old AI folder, and no file inside it l
 | `ai-prompts-articles.md` | `ai-chat/ai-prompts-articles.md` | 2024-04-04 | last edit |  |
 | `ai-prompts-links.md` | `ai-chat/ai-prompts-links.md` | 2024-04-04 | last edit |  |
 
-## archive-2025/
+## 2025/
 
 | New name | Old path | Dated | By | Note |
 |---|---|---|---|---|

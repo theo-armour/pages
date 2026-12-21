@@ -54,7 +54,6 @@ Summarize, list, ask, classify, explain, format, extract, translate to Spanish..
 
 Answer the question, give me,
 
-
 ## Output Format
 
 ### Task of this Component
