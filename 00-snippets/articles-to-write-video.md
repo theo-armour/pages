@@ -4,9 +4,7 @@ medium.com ways to split my writing personalities
 
 newest at top
 
-* 2026-12-21: Arts, Crafts and professions that may start to come back to life ~ Florists ~ Garden clubs, kennel clubs, and other clubs
-* Kite Makers
-* People who do strange things for TikTok viewing
+* 2026-12-21: Arts, Crafts and professions that may start to come back to life ~ Florists ~ Garden clubs, kennel clubs, and other clubs ~ Kite Makers ~ People who do strange things for TikTok viewing
 * 2026-12-12: A policy for naming buildings — with people who have done bad things.
 * Blog post: Cruel Optimism
 * Blog post: Nvidia is about money Not about AI.
