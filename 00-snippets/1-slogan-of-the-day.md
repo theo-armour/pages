@@ -2,6 +2,29 @@
 
 * <a href="https://app.raindrop.io/my/36615030">https://app.raindrop.io/my/36615030</a>
 * Newest at top
+
+* 2026-12-02: Polymoth: Give me any material, and I'll chew on it.
+* 2026-12-02 Perhaps the main thing is being happy and who cares if it's true or not
+* 2026-11-27: Candide: "il faut cultiver notre jardin"
+* 2026-10-07: Sara McVey: My glass is not half empty. My glass is not half full. My glass is refillable.
+* 2026-08-16: An unused space doesn’t stay empty on its own. It fills with whatever’s easiest, usually rumination, unless you fill it with something better first. https://medium.com/illumination-retirement-aging-legacy/retirement-doesnt-retire-your-brain-93dd102b53b3
+* 2026-08-10: I am a true scatterbrain. My brain's scatters stuff all over the place. I'm a bit foolhardy. I have a hardy hunger to stay foolish! I am a wiseacre. My wisdom is spread over many acres - thinly.
+* 2026-07-22: If I'm unhappy, it's my fault.
+2026-07-17: slashdot: Is it possible that software is not like anything else, that it is meant to be discarded: that the whole point is to always see it as a soap bubble?
+* 2026-06-29: Let people know you're standing on the shoulders of giants. Quote everything you write!
+* 2026-06-16: "I would prefer not to..." from herman melville, https://en.wikipedia.org/wiki/Bartleby,_the_Scrivener
+* 2026-06-16: Me: Don't answer a question with another question
+2026-06-16: ?? "Tell me more..."
+*2026-05-30: Https://slashdot.org/ ~ If you want to know what happens after you die, go look at Dead Stuff.
+* 2026-04-12 ~ https://fs.blog/brain-food/april-12-2026/ ~ Pressure is a privilege.
+* 2026-04-02: To be is to program ~ SlashDot
+* 2026-03-16: Possessions increase to fill the space available for their storage. -- Ryan ~ SlashDot
+* 2026-01-29: https://jamesclear.com/3-2-1/january-29-2026: "To simplify before you understand the details is ignorance ~ To simplify after you understand the details is genius."
+* "Work is endless. Exercise is endless. Parenting is endless. Same with marriage, writing, investing, creating, and more. You get to choose the parts of your life, but many of the important things in life cannot be "finished."
+* Do not approach an endless game with a finite mindset. The objective is not to be done, but to settle into a daily lifestyle you can sustain and that allows you to make daily progress on the areas that matter.
+* Embrace the fact that life is continual and look for ways to enjoy the daily practice."
+* “I am Me, and I hope to become Me more and more.”
+
 * 2025-12-18 Alix: Saying no to one thing is saying yes to yourself!
 * 2025-11-28 "One easy way to show you care about others is to ask them questions about their life.
 * What are they excited about?
@@ -139,7 +162,6 @@
 * If you taste something, digest something
 * If you smell something, remember something
 * If you touch something, feel something
-* ??
 * If there's an issue to nip in the bud, then throw money at it
 * 2024-01-02 ~ theo: sometimes you just have to dive in and then you find your sea legs ~ <a href="https://en.wikipedia.org/wiki/Anti-proverb">https://en.wikipedia.org/wiki/Anti-proverb</a>
 * Example: Nature abhors a double negative
