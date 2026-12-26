@@ -10,3 +10,9 @@
 
 * https://www.gutenberg.org/files/19942/
 * https://www.gutenberg.org/files/19942/19942-h/19942-h.htm
+
+## Pangloss
+
+* The best of all possible worlds
+* cause and effect
+* self determination
