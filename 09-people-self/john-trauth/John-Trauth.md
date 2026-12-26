@@ -2,8 +2,6 @@
 
 * https://www.linkedin.com/in/john-trauth-a3a5186/
 * https://johntrauth.com/
-
-
 * 29 non-profits
 
 ## 2026-11-16
