@@ -17,12 +17,13 @@ Try them all!!
 * Darlene + baby Howard + Eric Gough&B+F
 * Grayson ~ bike + jeep
 * Gus ~ two houses ~ van  
-  * Lauren ~ Jade ~ vadjag
+  * Lauren ~ Jade ~ vidjash?
   * Kyle
+  * Wife?
   * Dogs: Holly ~ cubby? ~  Poodle: lean?
 * Howard + carl
 * John: trenchcoat
-* Kevin  ~ white hair
+* Kevin ~ white hair
 * Liz + Rhubarb
 * Mark ~ appraiser, pony tail
 * Masai + two dogs
