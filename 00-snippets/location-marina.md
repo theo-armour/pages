@@ -19,7 +19,7 @@ Try them all!!
 * Gus ~ two houses ~ van  
   * Lauren ~ Jade ~ vidjash?
   * Kyle
-  * Wife
+  * Wife?
   * Dogs: Holly ~ cubby? ~  Poodle: lean?
 * Howard + carl
 * John: trenchcoat
