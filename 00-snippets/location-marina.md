@@ -23,7 +23,7 @@ Try them all!!
   * Dogs: Holly ~ cubby? ~  Poodle: lean?
 * Howard + carl
 * John: trenchcoat
-* Kevin  ~ white hair
+* Kevin ~ white hair
 * Liz + Rhubarb
 * Mark ~ appraiser, pony tail
 * Masai + two dogs
