@@ -1,6 +1,8 @@
 # Look after all your senses
 
-*Brain · Evidence: NIH research summary*
+tags #aging #hearing-vision #official-guidance #checkup #dementia
+
+*Hearing and vision · Evidence: NIH research summary*
 
 Hearing, vision and other sensory loss are tied to dementia risk. Trouble communicating leads to less contact with people, and from there to isolation and loneliness.
 

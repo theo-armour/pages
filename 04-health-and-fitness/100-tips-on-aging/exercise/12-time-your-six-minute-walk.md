@@ -1,5 +1,7 @@
 # Time your six-minute walk
 
+tags #aging #exercise #from-my-notes #self-test #independence
+
 *Exercise · From my notes*
 
 How far can you walk in six minutes? It is a standard test of fitness and frailty, and a number you can track.

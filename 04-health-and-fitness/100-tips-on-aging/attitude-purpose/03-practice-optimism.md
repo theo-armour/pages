@@ -1,5 +1,7 @@
 # Practice optimism
 
+tags #aging #attitude-purpose #observational-study #mindset #longevity
+
 *Attitude and purpose · Evidence: observational study (about 71,000 people)*
 
 The most optimistic men and women lived 11-15% longer than the least optimistic, and were more likely to reach 85.

@@ -1,5 +1,7 @@
 # Get your papers in one place
 
+tags #aging #planning #official-guidance #one-time
+
 *Planning · Evidence: NIH guidance*
 
 Gather your estate, financial and health documents in one place, and tell someone you trust where that is.

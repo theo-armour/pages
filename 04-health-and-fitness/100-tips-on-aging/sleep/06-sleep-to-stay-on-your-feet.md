@@ -1,5 +1,7 @@
 # Sleep to stay on your feet
 
+tags #aging #sleep #official-guidance #daily-habit #falls
+
 *Sleep · Evidence: NIH guidance*
 
 Being tired makes you more likely to fall. Getting enough sleep is on NIA's list of ways to prevent falls.

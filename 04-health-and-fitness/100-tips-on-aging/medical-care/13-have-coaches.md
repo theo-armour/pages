@@ -1,5 +1,7 @@
 # Have coaches
 
+tags #aging #medical-care #my-tip #independence
+
 *Medical care · My own tip*
 
 > You have coaches for fitness, diet and health

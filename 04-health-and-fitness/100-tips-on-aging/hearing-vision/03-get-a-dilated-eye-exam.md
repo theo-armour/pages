@@ -1,6 +1,8 @@
 # Get a dilated eye exam every year or two
 
-*Medical care · Evidence: NIH guidance*
+tags #aging #hearing-vision #official-guidance #checkup
+
+*Hearing and vision · Evidence: NIH guidance*
 
 After 60, have a dilated eye exam every one to two years. Many eye diseases have no early symptoms; the exam is the only way to know.
 

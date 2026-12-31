@@ -1,5 +1,7 @@
 # For insomnia, try CBT-I before pills
 
+tags #aging #sleep #official-guidance #ask-your-doctor #mood
+
 *Sleep · Evidence: clinical guideline (strong recommendation)*
 
 Cognitive behavioral therapy for insomnia is the recommended first treatment for chronic insomnia in all adults. It works in person, in groups, online or from a book. Medication is a second step to discuss only if CBT-I alone fails.

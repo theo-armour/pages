@@ -1,5 +1,7 @@
 # Bring a list to every appointment
 
+tags #aging #medical-care #official-guidance #ask-your-doctor
+
 *Medical care · Evidence: NIH guidance*
 
 Write down your concerns beforehand, most important first, and bring your list of medicines.

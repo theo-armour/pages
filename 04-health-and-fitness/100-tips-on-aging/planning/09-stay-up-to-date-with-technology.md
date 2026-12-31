@@ -1,5 +1,7 @@
 # Stay up to date with technology
 
+tags #aging #planning #my-tip #independence
+
 *Planning · My own tip*
 
 > You are up to date with technology

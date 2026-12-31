@@ -1,5 +1,7 @@
 # Turn a worry into a next step
 
+tags #aging #attitude-purpose #from-my-notes #mindset #mood
+
 *Attitude and purpose · From my notes*
 
 > When you notice that you're worried about something, push yourself to come up with a next step or to take action.

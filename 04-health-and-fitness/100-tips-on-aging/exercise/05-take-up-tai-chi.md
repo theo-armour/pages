@@ -1,5 +1,7 @@
 # Take up tai chi
 
+tags #aging #exercise #randomized-trial #weekly-habit #falls
+
 *Exercise · Evidence: Cochrane review of randomized trials*
 
 Tai chi is one of the best-tested ways to avoid falls. In a Cochrane review it cut the number of people who fell by about 20%.

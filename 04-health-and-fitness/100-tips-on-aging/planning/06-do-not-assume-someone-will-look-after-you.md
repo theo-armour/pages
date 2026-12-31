@@ -1,5 +1,7 @@
 # Don't assume someone will look after you
 
+tags #aging #planning #my-tip #mindset #independence
+
 *Planning · My own tip*
 
 > Do not assume that someone will look after you

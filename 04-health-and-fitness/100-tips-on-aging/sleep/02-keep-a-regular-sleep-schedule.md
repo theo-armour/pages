@@ -1,5 +1,7 @@
 # Keep a regular sleep schedule
 
+tags #aging #sleep #observational-study #daily-habit #longevity
+
 *Sleep · Evidence: observational study (wearables, about 61,000 people)*
 
 Going to bed and getting up at the same times predicted lower risk of death better than how long people slept.

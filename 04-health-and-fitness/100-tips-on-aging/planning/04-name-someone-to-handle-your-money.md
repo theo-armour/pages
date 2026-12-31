@@ -1,5 +1,7 @@
 # Name someone to handle your money
 
+tags #aging #planning #official-guidance #one-time #money
+
 *Planning · Evidence: Consumer Financial Protection Bureau guidance*
 
 Decide now who would manage your finances if you couldn't, and put it in writing with a power of attorney.

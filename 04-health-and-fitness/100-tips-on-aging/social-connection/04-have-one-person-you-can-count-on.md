@@ -1,5 +1,7 @@
 # Have one person you can count on
 
+tags #aging #social-connection #observational-study #mood
+
 *Social connection · Evidence: 85-year observational study*
 
 It isn't the number of friends. Everyone needs at least one solid relationship - someone to count on in times of need. Robert Waldinger calls keeping these up "social fitness": it takes regular exercise, like the physical kind.

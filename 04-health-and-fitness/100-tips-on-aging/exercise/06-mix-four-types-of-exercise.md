@@ -1,5 +1,7 @@
 # Mix four types of exercise
 
+tags #aging #exercise #official-guidance #weekly-habit #strength #falls
+
 *Exercise · Evidence: NIH guidance*
 
 Endurance, strength, balance and flexibility each do a different job. Don't only walk: add strength work, balance practice and stretching through the week.

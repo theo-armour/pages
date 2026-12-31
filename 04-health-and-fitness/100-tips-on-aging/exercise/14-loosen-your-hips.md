@@ -1,5 +1,7 @@
 # Loosen your hips
 
+tags #aging #exercise #from-my-notes #daily-habit #independence
+
 *Exercise · From my notes*
 
 > Sitting all day is hard on your hips. Try this simple routine for better mobility.

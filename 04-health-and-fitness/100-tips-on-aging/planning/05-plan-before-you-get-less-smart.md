@@ -1,5 +1,7 @@
 # Plan before you get less smart
 
+tags #aging #planning #my-tip #mindset
+
 *Planning · My own tip*
 
 > The smart thing to do is to plan well before you get to be less smart

@@ -1,5 +1,7 @@
 # Tell your doctor what matters to you
 
+tags #aging #medical-care #official-guidance #ask-your-doctor
+
 *Medical care · Evidence: care framework (Institute for Healthcare Improvement)*
 
 Good care for older adults is built on the "4Ms": What Matters, Medication, Mentation and Mobility. The first one is yours to supply. Say what you want your health for, so the care is aimed at it.

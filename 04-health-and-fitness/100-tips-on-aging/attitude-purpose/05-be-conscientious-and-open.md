@@ -1,5 +1,7 @@
 # Be conscientious and open
 
+tags #aging #attitude-purpose #from-my-notes #mindset
+
 *Attitude and purpose · From my notes on Daniel Levitin*
 
 > the two most important personality correlates that predict successful aging are conscientiousness and openness to experience.

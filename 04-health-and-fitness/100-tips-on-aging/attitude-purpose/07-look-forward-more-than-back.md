@@ -1,5 +1,7 @@
 # Look forward more than back
 
+tags #aging #attitude-purpose #my-tip #mindset
+
 *Attitude and purpose · My own tip*
 
 > Thinking about the future offers more opportunities than thinking about the past.

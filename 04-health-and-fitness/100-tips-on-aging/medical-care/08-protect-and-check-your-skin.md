@@ -1,5 +1,7 @@
 # Protect and check your skin
 
+tags #aging #medical-care #official-guidance #daily-habit #checkup
+
 *Medical care · Evidence: NIH guidance*
 
 Wear a hat and broad-spectrum sunscreen outdoors, moisturize daily and check your skin regularly for changes. Be skeptical of anything sold as "anti-aging".

@@ -1,6 +1,8 @@
 # Get cataracts fixed
 
-*Brain · Evidence: observational study (about 3,000 people)*
+tags #aging #hearing-vision #observational-study #one-time #ask-your-doctor #dementia
+
+*Hearing and vision · Evidence: observational study (about 3,000 people)*
 
 People who had cataract surgery had roughly 30% lower risk of dementia, lasting at least ten years. Glaucoma surgery, which doesn't restore sight, showed no such link.
 

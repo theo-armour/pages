@@ -1,5 +1,7 @@
 # Get better at handling anger
 
+tags #aging #attitude-purpose #from-my-notes #mindset #mood
+
 *Attitude and purpose · From my notes*
 
 > age improvements in quality of life were explained by variance in anger regulation indicating that improved management of emotions with age is an important factor in maintaining well-being in old age.

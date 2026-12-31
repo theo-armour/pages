@@ -1,5 +1,7 @@
 # Exercise, but not near bedtime
 
+tags #aging #sleep #official-guidance #daily-habit
+
 *Sleep · Evidence: NIH guidance*
 
 Regular exercise helps sleep, as long as it isn't too close to bedtime. One of NIA's six healthy sleep habits.

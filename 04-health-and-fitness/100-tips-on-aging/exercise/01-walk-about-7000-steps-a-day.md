@@ -1,5 +1,7 @@
 # Walk about 7,000 steps a day
 
+tags #aging #exercise #observational-study #daily-habit #longevity #dementia #falls
+
 *Exercise · Evidence: meta-analysis of observational studies*
 
 You don't need 10,000. Compared with 2,000 steps a day, 7,000 steps was linked to 47% lower risk of death, 38% lower dementia risk and 28% fewer falls. Most of the benefit arrives by 5,000 to 7,000 steps.

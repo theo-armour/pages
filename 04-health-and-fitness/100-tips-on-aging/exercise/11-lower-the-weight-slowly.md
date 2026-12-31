@@ -1,5 +1,7 @@
 # Lower the weight slowly
 
+tags #aging #exercise #from-my-notes #weekly-habit #strength
+
 *Exercise · From my notes - I have not re-checked the study*
 
 The lowering half of a lift may do most of the work.

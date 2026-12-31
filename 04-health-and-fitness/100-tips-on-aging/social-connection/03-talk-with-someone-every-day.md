@@ -1,5 +1,7 @@
 # Talk with someone every day
 
+tags #aging #social-connection #official-guidance #daily-habit #mood
+
 *Social connection · Evidence: NIH guidance · and my own tip*
 
 Put contact with family, friends or neighbors on the schedule rather than leaving it to chance.

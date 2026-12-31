@@ -1,6 +1,8 @@
 # Get your hearing checked
 
-*Medical care · Evidence: NIH guidance*
+tags #aging #hearing-vision #official-guidance #checkup #dementia
+
+*Hearing and vision · Evidence: NIH guidance*
 
 About one in three older adults has hearing loss. See your doctor if you have trouble on the phone, find conversations hard to follow, or often ask people to repeat themselves.
 

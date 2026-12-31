@@ -1,5 +1,7 @@
 # Move to lift your mood
 
+tags #aging #exercise #randomized-trial #weekly-habit #mood
+
 *Exercise · Evidence: umbrella review of randomized trials*
 
 Across 97 reviews covering 1,039 trials, physical activity moderately reduced symptoms of depression, anxiety and distress compared with usual care. Higher intensity helped more.

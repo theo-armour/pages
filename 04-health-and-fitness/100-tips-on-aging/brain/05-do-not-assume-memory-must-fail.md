@@ -1,5 +1,7 @@
 # Don't assume memory must fail
 
+tags #aging #brain #official-guidance #mindset #dementia
+
 *Brain · Evidence: NIH guidance*
 
 Dementia is not a normal part of aging, and older adults can still learn new things and form new memories.

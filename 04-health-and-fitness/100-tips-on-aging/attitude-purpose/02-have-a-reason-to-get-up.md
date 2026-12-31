@@ -1,5 +1,7 @@
 # Have a reason to get up
 
+tags #aging #attitude-purpose #observational-study #mindset #longevity
+
 *Attitude and purpose · Evidence: observational study (6,985 adults over 50)*
 
 People with the weakest sense of purpose in life were more than twice as likely to die during follow-up as those with the strongest.

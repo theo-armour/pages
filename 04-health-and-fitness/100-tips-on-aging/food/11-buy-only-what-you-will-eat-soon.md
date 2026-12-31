@@ -1,5 +1,7 @@
 # Buy only what you will eat soon
 
+tags #aging #food #my-tip #daily-habit
+
 *Food · My own tip*
 
 > Never buy much more than you will eat in a day or two

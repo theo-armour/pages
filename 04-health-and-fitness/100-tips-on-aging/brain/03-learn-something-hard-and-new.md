@@ -1,5 +1,7 @@
 # Learn something hard and new
 
+tags #aging #brain #randomized-trial #weekly-habit #dementia
+
 *Brain · Evidence: randomized trial (Synapse Project)*
 
 Older adults who spent three months learning digital photography or quilting - about 16 hours a week - improved their memory. Those who only socialized or did easy activities gained little. It has to be demanding and new.

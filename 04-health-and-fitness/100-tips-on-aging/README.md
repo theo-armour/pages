@@ -2,7 +2,7 @@
 
 tags #aging #health #fitness #habits
 
-Like a box of 3 x 5 cards: one tip per file, one folder per category. "100" is a round number, not a count - there are 87 so far.
+Like a box of 3 x 5 cards: one tip per file, one folder per category. "100" is a round number, not a count - there are 94 so far.
 
 Each card has the tip, how strong the evidence is, and a link to its source. Sources are the U.S. National Institute on Aging, CDC, Medicare, the U.S. Preventive Services Task Force and peer-reviewed studies. Within a category the cards run roughly from best-supported to least, with my own tips and leads from my notes at the end.
 
@@ -11,6 +11,15 @@ Each card has the tip, how strong the evidence is, and a link to its source. Sou
 * Everything else was assembled by Claude on 2026-12-30. The tip text is a summary, not a quotation - follow the link for the source's own words.
 
 Not medical advice. Check anything that matters with a doctor.
+
+## Tags
+
+Every card has a `tags` line under its title, so a search for a tag finds tips across categories.
+
+* Category: #exercise #food #sleep #brain #hearing-vision #social-connection #attitude-purpose #medical-care #safety #planning
+* Evidence: #official-guidance #randomized-trial #observational-study #my-tip #from-my-notes
+* Kind of action: #daily-habit #weekly-habit #one-time #checkup #ask-your-doctor #mindset #self-test
+* What it helps: #longevity #dementia #falls #heart #mood #strength #independence #money #weather
 
 ## Exercise
 
@@ -56,13 +65,25 @@ Not medical advice. Check anything that matters with a doctor.
 ## Brain
 
 * [Know the 14 dementia risk factors](brain/01-know-the-14-dementia-risk-factors.md)
-* [Treat hearing loss](brain/02-treat-hearing-loss.md)
-* [Keep your blood pressure down - for your brain](brain/03-keep-your-blood-pressure-down.md)
-* [Learn something hard and new](brain/04-learn-something-hard-and-new.md)
-* [Combine exercise, diet, challenge and company](brain/05-combine-exercise-diet-challenge-and-company.md)
-* [Get cataracts fixed](brain/06-get-cataracts-fixed.md)
-* [Look after all your senses](brain/07-look-after-all-your-senses.md)
-* [Don't assume memory must fail](brain/08-do-not-assume-memory-must-fail.md)
+* [Keep your blood pressure down - for your brain](brain/02-keep-your-blood-pressure-down.md)
+* [Learn something hard and new](brain/03-learn-something-hard-and-new.md)
+* [Combine exercise, diet, challenge and company](brain/04-combine-exercise-diet-challenge-and-company.md)
+* [Don't assume memory must fail](brain/05-do-not-assume-memory-must-fail.md)
+
+## Hearing and vision
+
+* [Treat hearing loss](hearing-vision/01-treat-hearing-loss.md)
+* [Get your hearing checked](hearing-vision/02-get-your-hearing-checked.md)
+* [Get a dilated eye exam every year or two](hearing-vision/03-get-a-dilated-eye-exam.md)
+* [Get cataracts fixed](hearing-vision/04-get-cataracts-fixed.md)
+* [Look after all your senses](hearing-vision/05-look-after-all-your-senses.md)
+* [Consider over-the-counter hearing aids](hearing-vision/06-consider-over-the-counter-hearing-aids.md)
+* [Protect the hearing you have](hearing-vision/07-protect-the-hearing-you-have.md)
+* [Wear sunglasses, even on cloudy days](hearing-vision/08-wear-sunglasses-even-on-cloudy-days.md)
+* [Know the eye emergencies](hearing-vision/09-know-the-eye-emergencies.md)
+* [Ask about AREDS2 if you have macular degeneration](hearing-vision/10-ask-about-areds2-if-you-have-macular-degeneration.md)
+* [Rest your eyes with 20-20-20](hearing-vision/11-rest-your-eyes-with-20-20-20.md)
+* [Ask your family about eye disease](hearing-vision/12-ask-your-family-about-eye-disease.md)
 
 ## Social connection
 
@@ -93,17 +114,15 @@ Not medical advice. Check anything that matters with a doctor.
 * [Keep your vaccines current](medical-care/02-keep-your-vaccines-current.md)
 * [Have your medicines reviewed](medical-care/03-have-your-medicines-reviewed.md)
 * [Know your blood pressure](medical-care/04-know-your-blood-pressure.md)
-* [Get a dilated eye exam every year or two](medical-care/05-get-a-dilated-eye-exam.md)
-* [Get your hearing checked](medical-care/06-get-your-hearing-checked.md)
-* [Get a bone density scan](medical-care/07-get-a-bone-density-scan.md)
-* [Screen for colorectal cancer to 75](medical-care/08-screen-for-colorectal-cancer.md)
-* [Quit smoking - at any age](medical-care/09-quit-smoking-at-any-age.md)
-* [Protect and check your skin](medical-care/10-protect-and-check-your-skin.md)
-* [Look after your teeth](medical-care/11-look-after-your-teeth.md)
-* [Don't accept depression as normal](medical-care/12-do-not-accept-depression-as-normal.md)
-* [Tell your doctor what matters to you](medical-care/13-tell-your-doctor-what-matters-to-you.md)
-* [Bring a list to every appointment](medical-care/14-bring-a-list-to-every-appointment.md)
-* [Have coaches](medical-care/15-have-coaches.md)
+* [Get a bone density scan](medical-care/05-get-a-bone-density-scan.md)
+* [Screen for colorectal cancer to 75](medical-care/06-screen-for-colorectal-cancer.md)
+* [Quit smoking - at any age](medical-care/07-quit-smoking-at-any-age.md)
+* [Protect and check your skin](medical-care/08-protect-and-check-your-skin.md)
+* [Look after your teeth](medical-care/09-look-after-your-teeth.md)
+* [Don't accept depression as normal](medical-care/10-do-not-accept-depression-as-normal.md)
+* [Tell your doctor what matters to you](medical-care/11-tell-your-doctor-what-matters-to-you.md)
+* [Bring a list to every appointment](medical-care/12-bring-a-list-to-every-appointment.md)
+* [Have coaches](medical-care/13-have-coaches.md)
 
 ## Safety
 
@@ -125,6 +144,21 @@ Not medical advice. Check anything that matters with a doctor.
 * [Ask if your home will still suit you](planning/07-ask-if-your-home-will-still-suit-you.md)
 * [Move first, downsize second](planning/08-move-first-downsize-second.md)
 * [Stay up to date with technology](planning/09-stay-up-to-date-with-technology.md)
+
+## Agenda
+
+Suggestions not yet done:
+
+* Add a money-matters category
+* Add a "try this today" line to each card, so it is easy to act on
+* Tip of the day: show one card at random
+* A printable layout, so they become real 3 x 5 cards
+* Read each source in full and spot-check the figures - the tip text was written from search summaries
+* Re-check the three cards that carry only a saved link and its headline: lowering weights, breath training, hip mobility
+* Make a card from my saved link on eating dinner early, once the study's finding is confirmed
+* Add a card on how smell and taste change with age
+* Review the "what it helps" tags - they are judgment calls
+* Six more cards to reach 100
 
 ## See also
 

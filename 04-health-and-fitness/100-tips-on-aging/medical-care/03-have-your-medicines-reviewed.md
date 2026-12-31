@@ -1,5 +1,7 @@
 # Have your medicines reviewed
 
+tags #aging #medical-care #official-guidance #checkup #falls
+
 *Medical care · Evidence: NIH guidance + American Geriatrics Society criteria*
 
 Keep one current list of everything you take - prescriptions, over-the-counter drugs, supplements - and show it to every doctor. Ask whether any are on the list of medicines older adults should avoid or use with caution. Never stop one without asking first.

@@ -1,6 +1,8 @@
 # Treat hearing loss
 
-*Brain · Evidence: randomized trial - benefit seen in the higher-risk group only*
+tags #aging #hearing-vision #randomized-trial #one-time #ask-your-doctor #dementia
+
+*Hearing and vision · Evidence: randomized trial - benefit seen in the higher-risk group only*
 
 In the ACHIEVE trial, hearing aids made no difference to thinking across everyone studied. But among older adults at higher risk of dementia, they slowed cognitive decline by almost half over three years.
 
