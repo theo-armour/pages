@@ -151,7 +151,6 @@ Suggestions not yet done:
 
 * Add a money-matters category
 * Add a "try this today" line to each card, so it is easy to act on
-* Tip of the day: show one card at random
 * A printable layout, so they become real 3 x 5 cards
 * Read each source in full and spot-check the figures - the tip text was written from search summaries
 * Re-check the three cards that carry only a saved link and its headline: lowering weights, breath training, hip mobility
